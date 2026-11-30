@@ -48,7 +48,7 @@ function hamletPage() {
     installHint(),
     h('div', { class: 'hero-mascot' }, mascot(120)),
     h('h1', { class: 'hero center', text: 'Ready to rehearse?' }),
-    h('p', { class: 'secondary center', text: `Hamlet · ${total} quotes · Acts 1–3` }),
+    h('p', { class: 'secondary center', text: `Hamlet · ${total} quotes · Acts 1–${Math.max(1, ...vm.quotes.map((q) => q.act))}` }),
     h('div', { class: 'mastered-row' },
       h('span', { class: 'body strong', text: 'Mastered' }),
       h('span', { class: 'secondary strong', text: `${mastered} of ${total}` })),

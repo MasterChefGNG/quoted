@@ -4,10 +4,11 @@ import { h, bigButton, mascot } from './ui.js';
 import * as store from './store.js';
 
 export const LATEST_UPDATE = {
-  id: '2026-11-23-dark-mode',
-  date: '23 November 2026',
+  id: '2026-11-30-acts-3-4-quotes',
+  date: '30 November 2026',
   notes: [
-    'Dark mode: turn it on in Settings, under Appearance.',
+    "25 new quotes from Act 3, Scene 4 to Act 4, Scene 4. That's 57 quotes in all.",
+    'Pick Act 4 in the setup to practise just the new ones.',
   ],
 };
 

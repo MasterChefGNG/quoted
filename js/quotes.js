@@ -409,5 +409,319 @@ export const QUOTES = [
    "Guilt",
    "Appearance vs reality"
   ]
+ },
+ {
+  "id": 33,
+  "text": "Hamlet, thou hast thy father much offended.",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Marriage and family"
+  ]
+ },
+ {
+  "id": 34,
+  "text": "Mother, you have my father much offended.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Marriage and family",
+   "Corruption"
+  ]
+ },
+ {
+  "id": 35,
+  "text": "You are the Queen, your husband's brother's wife; / And—would it were not so!—you are my mother.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Marriage and family",
+   "Women"
+  ]
+ },
+ {
+  "id": 36,
+  "text": "O, what a rash and bloody deed is this!",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Death and despair"
+  ]
+ },
+ {
+  "id": 37,
+  "text": "A bloody deed! Almost as bad, good mother, / As kill a king and marry with his brother.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Corruption",
+   "Marriage and family"
+  ]
+ },
+ {
+  "id": 38,
+  "text": "Thou wretched, rash, intruding fool, farewell! / I took thee for thy better.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Revenge",
+   "Death and despair"
+  ]
+ },
+ {
+  "id": 39,
+  "text": "Hyperion's curls, the front of Jove himself, [...] A combination and a form indeed / Where every god did seem to set his seal / To give the world assurance of a man. / This was your husband. Look you now what follows: / Here is your husband, like a mildewed ear / Blasting his wholesome brother.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Appearance vs reality",
+   "Corruption",
+   "Marriage and family"
+  ]
+ },
+ {
+  "id": 40,
+  "text": "O Hamlet, speak no more! / Thou turn'st mine eyes into my very soul, / And there I see such black and grained spots / As will not leave their tinct.",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Guilt",
+   "Women"
+  ]
+ },
+ {
+  "id": 41,
+  "text": "O, speak to me no more! / These words like daggers enter in mine ears. / No more, sweet Hamlet!",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Guilt"
+  ]
+ },
+ {
+  "id": 42,
+  "text": "A murderer and a villain, / A slave that is not twentieth part the tithe / Of your precedent lord...",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Corruption"
+  ]
+ },
+ {
+  "id": 43,
+  "text": "Do you not come your tardy son to chide...",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Delay"
+  ]
+ },
+ {
+  "id": 44,
+  "text": "Do not forget. This visitation / Is but to whet thy almost blunted purpose.",
+  "speakers": [
+   "Ghost"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Delay",
+   "Revenge"
+  ]
+ },
+ {
+  "id": 45,
+  "text": "This is the very coinage of your brain.",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Madness",
+   "Appearance vs reality"
+  ]
+ },
+ {
+  "id": 46,
+  "text": "Confess yourself to heaven; / Repent what's past, avoid what is to come, / And do not spread the compost on the weeds / To make them ranker.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Guilt",
+   "Corruption"
+  ]
+ },
+ {
+  "id": 47,
+  "text": "I must be cruel only to be kind.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Marriage and family"
+  ]
+ },
+ {
+  "id": 48,
+  "text": "I essentially am not in madness, / But mad in craft.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 3,
+  "scene": 4,
+  "themes": [
+   "Madness",
+   "Appearance vs reality"
+  ]
+ },
+ {
+  "id": 49,
+  "text": "Mad as the sea and wind when both contend / Which is the mightier.",
+  "speakers": [
+   "Gertrude"
+  ],
+  "act": 4,
+  "scene": 1,
+  "themes": [
+   "Madness"
+  ]
+ },
+ {
+  "id": 50,
+  "text": "This mad young man.",
+  "speakers": [
+   "Claudius"
+  ],
+  "act": 4,
+  "scene": 1,
+  "themes": [
+   "Madness"
+  ]
+ },
+ {
+  "id": 51,
+  "text": "When he needs what you have gleaned, it is but squeezing you, and, sponge, you shall be dry again.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 2,
+  "themes": [
+   "Corruption"
+  ]
+ },
+ {
+  "id": 52,
+  "text": "The body is with the King, but the King is not with the body.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 2,
+  "themes": [
+   "Madness",
+   "Appearance vs reality"
+  ]
+ },
+ {
+  "id": 53,
+  "text": "He's loved of the distracted multitude, / Who like not in their judgment, but their eyes; / And where 'tis so, th' offender's scourge is weighed, / But never the offense.",
+  "speakers": [
+   "Claudius"
+  ],
+  "act": 4,
+  "scene": 3,
+  "themes": [
+   "Corruption",
+   "Appearance vs reality"
+  ]
+ },
+ {
+  "id": 54,
+  "text": "Your fat king and your lean beggar is but variable service—two dishes, but to one table. That's the end.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 3,
+  "themes": [
+   "Death and despair"
+  ]
+ },
+ {
+  "id": 55,
+  "text": "How all occasions do inform against me / And spur my dull revenge!",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 4,
+  "themes": [
+   "Revenge",
+   "Delay"
+  ]
+ },
+ {
+  "id": 56,
+  "text": "I do not know / Why yet I live to say 'This thing's to do,' / Sith I have cause, and will, and strength, and means / To do 't.",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 4,
+  "themes": [
+   "Delay"
+  ]
+ },
+ {
+  "id": 57,
+  "text": "O, from this time forth, / My thoughts be bloody, or be nothing worth!",
+  "speakers": [
+   "Hamlet"
+  ],
+  "act": 4,
+  "scene": 4,
+  "themes": [
+   "Revenge"
+  ]
  }
 ];

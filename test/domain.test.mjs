@@ -283,10 +283,28 @@ test('epoch days use the local calendar date', () => {
 
 // ---------- Quote data ----------
 
-test('all 32 quotes load with a speaker and a theme', () => {
-  assert.deepEqual(quotes.map((q) => q.id), range(1, 32));
+test('all 57 quotes load with a speaker and a theme', () => {
+  assert.deepEqual(quotes.map((q) => q.id), range(1, 57));
   quotes.forEach((q) => {
-    assert.ok(q.speakers.length > 0 && q.themes.length > 0 && q.act >= 1 && q.act <= 3, `quote ${q.id}`);
+    assert.ok(q.speakers.length > 0 && q.themes.length > 0 && q.act >= 1 && q.act <= 4, `quote ${q.id}`);
+  });
+});
+
+test('quotes 33 onwards match the acts 3 and 4 list exactly', () => {
+  const file = new URL('../../hamlet_quotes_acts_3_4.txt', import.meta.url);
+  if (!existsSync(file)) return;
+  // Unnumbered lines like: "text" (Act 3, Scene 4) - Speaker. Ids follow on from 33 in file order.
+  const pattern = /^"(.*)" \(Act (\d), Scene (\d)\) - (.+)$/;
+  const lines = readFileSync(file, 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l.startsWith('"'));
+  assert.equal(lines.length, 25);
+  lines.forEach((line, i) => {
+    const m = pattern.exec(line);
+    assert.ok(m, `unparsed: ${line}`);
+    const q = byId(33 + i);
+    assert.equal(q.text, m[1]);
+    assert.equal(q.act, Number(m[2]));
+    assert.equal(q.scene, Number(m[3]));
+    assert.deepEqual(q.speakers, [m[4].replace(/^The /, '')]);
   });
 });
 

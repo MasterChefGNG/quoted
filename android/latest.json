@@ -1,12 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "date": "23 November 2026",
+  "versionCode": 6,
+  "versionName": "1.2.2",
+  "date": "30 November 2026",
   "notes": [
-    "Because of the new Android rules in 2027, the Android app may be down for maintenance until February 2027."
+    "25 new quotes from Act 3, Scene 4 to Act 4, Scene 4. That's 57 quotes in all.",
+    "Pick Act 4 in the setup to practise just the new ones."
   ],
   "notice": [
     "Because of the new Android rules in 2027, the Android app may be down for maintenance until February 2027."
   ],
-  "apkUrl": "https://github.com/MasterChefGNG/quoted/releases/download/android-v1.2.1/quoted.apk"
+  "apkUrl": "https://github.com/MasterChefGNG/quoted/releases/download/android-v1.2.2/quoted.apk"
 }
